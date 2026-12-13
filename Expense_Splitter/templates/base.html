@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Expense Splitter{% endblock %}</title><link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}"></head>
+<body><div class="layout"><aside class="sidebar"><a class="logo" href="/">↗ <span>split<span class="purple-text">wise</span><small>EXPENSE MANAGER</small></span></a><div class="nav-label">WORKSPACE</div>
+<nav><a href="/">▦ &nbsp;Dashboard</a><a href="/groups">◫ &nbsp;My Groups</a><a href="/add-expense">＋ &nbsp;Add Expense</a><a href="/balances">⇄ &nbsp;Balances</a><a href="/transactions">↻ &nbsp;Transactions</a><a href="/reports">▤ &nbsp;Reports</a><a href="/settings">⚙ &nbsp;Settings</a></nav>
+<div class="user"><div class="avatar">PS</div><span><b>Project User</b><small>Personal workspace</small></span></div></aside><main><header><span>Workspace <i>/</i> {% block crumb %}Dashboard{% endblock %}</span><span class="saved">● &nbsp;All changes saved</span></header><section class="page">
+{% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="flash {{category}}">{{message}}</div>{% endfor %}{% endwith %}
+{% block content %}{% endblock %}<footer>Expense Splitter · Built with Python, Flask, HTML & CSS</footer></section></main></div></body></html>

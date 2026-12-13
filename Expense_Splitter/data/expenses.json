@@ -1,0 +1,66 @@
+[
+    {
+        "id": "3e180f62-d9e3-438d-9b5b-199b300a8513",
+        "group_id": "college-friends",
+        "title": "Dinner",
+        "amount": 1200,
+        "payer": "Rahul",
+        "participants": [
+            "Rahul",
+            "Aman",
+            "Priya",
+            "Rohan"
+        ],
+        "category": "Food",
+        "expense_date": "2026-12-13",
+        "created_at": "2026-12-13T13:01:29.743252"
+    },
+    {
+        "id": "99f05a29-9310-4382-8ece-a7d44de67ee5",
+        "group_id": "college-friends",
+        "title": "Movie",
+        "amount": 800,
+        "payer": "Aman",
+        "participants": [
+            "Rahul",
+            "Aman",
+            "Priya",
+            "Rohan"
+        ],
+        "category": "Entertainment",
+        "expense_date": "2026-12-13",
+        "created_at": "2026-12-13T13:01:29.743278"
+    },
+    {
+        "id": "cafb5d76-2e59-4363-9861-b322b7e9aa91",
+        "group_id": "college-friends",
+        "title": "Cab",
+        "amount": 400,
+        "payer": "Priya",
+        "participants": [
+            "Rahul",
+            "Aman",
+            "Priya",
+            "Rohan"
+        ],
+        "category": "Travel",
+        "expense_date": "2026-12-13",
+        "created_at": "2026-12-13T13:01:29.743291"
+    },
+    {
+        "id": "d0399295-5146-48b4-9dda-03c5699aa3be",
+        "group_id": "college-friends",
+        "title": "Snacks",
+        "amount": 300,
+        "payer": "Rohan",
+        "participants": [
+            "Rahul",
+            "Aman",
+            "Priya",
+            "Rohan"
+        ],
+        "category": "Food",
+        "expense_date": "2026-12-13",
+        "created_at": "2026-12-13T13:01:29.743301"
+    }
+]
